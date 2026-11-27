@@ -1,0 +1,13 @@
+{
+  "schema": "pi-our-free-model/upstream-snapshot/v1",
+  "repository": "https://github.com/Ebony-Vinyl/dsh-our-free-model.git",
+  "commit": "b1142bd4cb46dadfb6f5729f5e21025eca19f094",
+  "version": "2.9.1",
+  "directory": "vendor/our-free-model",
+  "manifest": "vendor/our-free-model.manifest.json",
+  "manifestSha256": "98c220f845c6177a889d2e389522b2c82060c84fbc0f7468cdbec55916c01e08",
+  "fileCount": 903,
+  "totalBytes": 180255429,
+  "policy": "Complete tracked upstream source, tests, prebuilt UI, engines and license notices; no local credentials, .git, node_modules or dist.",
+  "reproduce": "node scripts/vendor-upstream.mjs --source <clean-checkout> --commit b1142bd4cb46dadfb6f5729f5e21025eca19f094"
+}

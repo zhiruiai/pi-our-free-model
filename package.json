@@ -1,0 +1,33 @@
+{
+  "name": "pi-our-free-model",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Our Free Model for pi: the complete upstream runtime, channels and management interface with a native pi provider.",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/zhiruiai/pi-our-free-model.git" },
+  "homepage": "https://github.com/zhiruiai/pi-our-free-model",
+  "bugs": { "url": "https://github.com/zhiruiai/pi-our-free-model/issues" },
+  "keywords": ["pi-package", "pi-extension", "free-model", "llm-provider"],
+  "pi": { "extensions": ["./extension.ts"] },
+  "engines": { "node": "^22.19.0 || >=24.0.0" },
+  "files": ["extension.ts", "src", "vendor/our-free-model", "vendor/our-free-model.manifest.json", "scripts/verify-upstream.mjs", "UPSTREAM.json", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md", "docs"],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "verify:upstream": "node scripts/verify-upstream.mjs",
+    "test:upstream": "node scripts/test-upstream.mjs",
+    "prepack": "npm run check && npm run verify:upstream"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.6.1 <2",
+    "@earendil-works/pi-ai": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.6.1",
+    "@earendil-works/pi-ai": "1.6.1",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3"
+  }
+}

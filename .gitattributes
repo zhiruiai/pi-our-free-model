@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.wasm binary
+*.exe binary
+*.part binary
+# Preserve the pinned snapshot byte for byte, including original line endings.
+vendor/our-free-model/** -text
+vendor/our-free-model.manifest.json text eol=lf

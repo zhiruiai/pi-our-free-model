@@ -15,6 +15,7 @@ export const FALLBACK_IDS = [
 
 export interface CatalogEntry {
   id: string;
+  channel?: string;
   name?: string;
   vision?: boolean;
   input?: string[];
@@ -36,10 +37,19 @@ export interface CatalogEntry {
 const positive = (value: unknown, fallback: number) =>
   typeof value === "number" && Number.isFinite(value) && value > 0 ? Math.trunc(value) : fallback;
 
+// Cached Pi models do not carry the upstream channel field.
+const requiresThinking = (entry: CatalogEntry) => entry.id === "recursive/flint-v1.0:free"
+  && (entry.channel === "kilo" || entry.channel === undefined);
+
 export function toPiModel(entry: CatalogEntry): ProviderChatModelConfig {
   const channelReasoning = entry.reasoning && typeof entry.reasoning === "object" ? entry.reasoning : undefined;
   const declared = entry.efforts ?? entry.x_ofm_efforts ?? channelReasoning?.efforts?.map(row => row.id);
-  const efforts = Array.isArray(declared) ? declared.filter(value => typeof value === "string") : undefined;
+  // The public Kilo catalog advertises a generic reasoning toggle for Flint,
+  // but the live endpoint requires thinking (verified 2026-11-28). Keep its
+  // supported levels while preventing Pi from offering the rejected off value.
+  const mandatoryThinking = requiresThinking(entry);
+  const efforts = Array.isArray(declared) ? declared.filter(value => typeof value === "string"
+    && !(mandatoryThinking && ["disabled", "none", "off"].includes(value))) : undefined;
   const reasoning = typeof entry.reasoning === "boolean" ? entry.reasoning : Boolean(efforts?.length);
   const budgetLadder = efforts?.some(effort => ["light", "balanced", "deep"].includes(effort));
   let thinkingLevelMap: Model<"openai-completions">["thinkingLevelMap"];
@@ -95,6 +105,7 @@ export async function loadOfflineModels(dataDir: string): Promise<ProviderChatMo
           .filter(([key, value]) => ["off", "minimal", "low", "medium", "high", "xhigh", "max"].includes(key)
             && (value === null || typeof value === "string")));
       }
+      if (requiresThinking(entry)) model.thinkingLevelMap = { ...model.thinkingLevelMap, off: null };
       return model;
     });
   }

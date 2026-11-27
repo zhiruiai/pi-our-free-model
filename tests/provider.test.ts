@@ -25,6 +25,10 @@ test("offline catalog reads are side-effect free and safe", async () => {
     const cached = await loadOfflineModels(missing);
     assert.equal(cached[0].baseUrl, undefined);
     assert.equal(cached[0].headers, undefined);
+    fs.writeFileSync(path.join(missing, "pi-models.json"), JSON.stringify({version:1, models:[{
+      ...entry, id:"recursive/flint-v1.0:free", thinkingLevelMap:{off:"disabled",low:"low"},
+    }]}));
+    assert.equal((await loadOfflineModels(missing))[0].thinkingLevelMap?.off, null);
   } finally { fs.rmSync(parent, {recursive:true, force:true}); }
 });
 
@@ -43,6 +47,12 @@ test("thinking levels preserve the original ladder and declared menus", () => {
   } });
   assert.equal(account.reasoning, true);
   assert.equal(account.thinkingLevelMap?.high, "enabled");
+  const flint = toPiModel({ ...entry, id: "recursive/flint-v1.0:free", channel: "kilo",
+    efforts: ["disabled", "low", "medium", "high"], canDisableThinking: true });
+  assert.equal(flint.thinkingLevelMap?.off, null);
+  assert.equal(flint.thinkingLevelMap?.low, "low");
+  const otherKilo = toPiModel({ ...entry, channel: "kilo", efforts: ["disabled", "low"] });
+  assert.equal(otherKilo.thinkingLevelMap?.off, "disabled");
 });
 
 test("runtime coalesces starts, stops once and can restart", async () => {

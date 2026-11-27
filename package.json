@@ -1,6 +1,6 @@
 {
   "name": "pi-our-free-model",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Our Free Model for pi: the complete upstream runtime, channels and management interface with a native pi provider.",
   "type": "module",

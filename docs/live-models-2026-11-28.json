@@ -1,0 +1,889 @@
+{
+  "checkedDate": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "baselineCommit": "f2792f1bcfc1bc022193074d356009b537c2deac",
+  "method": "real pi provider streamSimple -> unchanged local OFM gateway -> public live upstream; no fixture, no imported accounts",
+  "scope": "Anonymous public free models only; no imported user account, EAC or paid-provider credentials. Catalog rows include automatic routers.",
+  "prompt": "Reply with exactly OK and no other text.",
+  "timeoutPerModelMs": 90000,
+  "sourceCounts": {
+    "anonymous": 11,
+    "kilo": 12,
+    "totalChannelEntries": 23,
+    "uniqueExactIds": 23,
+    "uniqueCatalogFamilies": 20
+  },
+  "summary": {
+    "entries": 23,
+    "success": 11,
+    "timeout": 1,
+    "rateLimited": 1,
+    "sharedLaneCooldownNotSent": 10
+  },
+  "results": [
+    {
+      "id": "big-pickle",
+      "name": "Big Pickle",
+      "channel": "anonymous",
+      "finalStatus": "rate_limited",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "rate_limited",
+          "startedAt": "2026-11-27T16:06:34.285Z",
+          "elapsedMs": 2383,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "mimo-v2.6-flash-free",
+      "name": "MiMo V2.6 Flash",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:37.370Z",
+          "elapsedMs": 18,
+          "firstTextMs": null,
+          "thinking": "minimal",
+          "maxTokens": 8192,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:38.092Z",
+          "elapsedMs": 13,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "iceman-free",
+      "name": "Iceman",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:38.808Z",
+          "elapsedMs": 15,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "beam-free",
+      "name": "Beam Free",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:39.525Z",
+          "elapsedMs": 21,
+          "firstTextMs": null,
+          "thinking": "low",
+          "maxTokens": 8192,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "flint-40b-free",
+      "name": "Flint 40B Free",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:40.248Z",
+          "elapsedMs": 14,
+          "firstTextMs": null,
+          "thinking": "low",
+          "maxTokens": 8192,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3 5 Super Vl Free",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:40.965Z",
+          "elapsedMs": 22,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "jev-1.13-free",
+      "name": "Jev 1 13 Free",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:41.690Z",
+          "elapsedMs": 82,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:42.473Z",
+          "elapsedMs": 20,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "hy4-flash-free",
+      "name": "Hy4 Flash",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:43.195Z",
+          "elapsedMs": 13,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "seaglass-alpha-free",
+      "name": "Seaglass Alpha Free",
+      "channel": "anonymous",
+      "finalStatus": "shared_lane_cooldown",
+      "upstreamRequestAttempted": false,
+      "attempts": [
+        {
+          "status": "shared_lane_cooldown",
+          "startedAt": "2026-11-27T16:06:43.911Z",
+          "elapsedMs": 11,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"our free model is holding this lane shut locally: a quota 429 recorded at 2026-11-27T16:06:36.658Z opened a cooldown on this exit (Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go) — it lifts at 2026-11-27T16:36:36.657Z; use \\\"解除车道锁定\\\" on the settings page to retry now, or switch the lane's exit proxy. Kilo and extension channels are unaffected\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        }
+      ]
+    },
+    {
+      "id": "kilo-auto/free",
+      "name": "Kilo Auto Free",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:34.286Z",
+          "elapsedMs": 1219,
+          "firstTextMs": 1216,
+          "thinking": "low",
+          "maxTokens": 8192,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 37,
+            "output": 44,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 41,
+            "totalTokens": 81,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Kilo ERNIE-5.5-Flash-Preview",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:34.286Z",
+          "elapsedMs": 1846,
+          "firstTextMs": 1820,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 44,
+            "output": 2,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 0,
+            "totalTokens": 46,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "Kilo LFM3-1.7B",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "rate_limited",
+          "startedAt": "2026-11-27T16:06:36.207Z",
+          "elapsedMs": 584,
+          "firstTextMs": null,
+          "thinking": "low",
+          "maxTokens": 8192,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "429: {\"message\":\"Provider returned error: liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok (Liquid)\",\"type\":\"rate_limit_error\",\"code\":\"RATE_LIMIT\",\"param\":null}"
+        },
+        {
+          "startedAt": "2026-11-27T16:14:52.642Z",
+          "elapsedMs": 2335,
+          "firstTextMs": 2246,
+          "reasoning": "low",
+          "stopReason": "stop",
+          "text": "OK",
+          "usage": {
+            "input": 19,
+            "output": 69,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 67,
+            "totalTokens": 88,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          },
+          "status": "success"
+        }
+      ]
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Kilo Particle-1",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:36.834Z",
+          "elapsedMs": 710,
+          "firstTextMs": 709,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 79,
+            "output": 2,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 0,
+            "totalTokens": 81,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "recursive/flint-v1.0:free",
+      "name": "Kilo Flint",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "error",
+          "startedAt": "2026-11-27T16:06:37.494Z",
+          "elapsedMs": 406,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "error",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "400: {\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"type\":\"invalid_request_error\",\"code\":\"CLIENT_ERROR\",\"param\":null}"
+        },
+        {
+          "startedAt": "2026-11-27T16:13:06.206Z",
+          "elapsedMs": 3494,
+          "firstTextMs": 3186,
+          "reasoning": "low",
+          "stopReason": "stop",
+          "text": "OK",
+          "usage": {
+            "input": 11,
+            "output": 21,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 19,
+            "totalTokens": 32,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          },
+          "status": "success"
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "Kilo Nemotron 3.5 Super VL",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:38.246Z",
+          "elapsedMs": 741,
+          "firstTextMs": 713,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 37,
+            "output": 2,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 0,
+            "totalTokens": 39,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "Kilo Nemotron 3.5 Lightning",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:38.603Z",
+          "elapsedMs": 12857,
+          "firstTextMs": 12852,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 37,
+            "output": 2,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 0,
+            "totalTokens": 39,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "Kilo Nemotron 3 Ultra",
+      "channel": "kilo",
+      "finalStatus": "timeout",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "timeout",
+          "startedAt": "2026-11-27T16:06:39.690Z",
+          "elapsedMs": 90015,
+          "firstTextMs": null,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "aborted",
+          "text": "",
+          "exactOk": false,
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "error": "Request was aborted"
+        }
+      ]
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "Kilo Nemotron 3 Nano Omni",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:52.168Z",
+          "elapsedMs": 728,
+          "firstTextMs": 727,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 37,
+            "output": 3,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 0,
+            "totalTokens": 40,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "openrouter/free",
+      "name": "Kilo OpenRouter Free Models Router",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:06:53.598Z",
+          "elapsedMs": 11635,
+          "firstTextMs": 11634,
+          "thinking": "low",
+          "maxTokens": 8192,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 37,
+            "output": 151,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 148,
+            "totalTokens": 188,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "reflection/beam-free",
+      "name": "Kilo Beam 1.0",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:07:05.936Z",
+          "elapsedMs": 2357,
+          "firstTextMs": 2264,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 72,
+            "output": 33,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 31,
+            "totalTokens": 105,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "stealth/glyph-cluster",
+      "name": "Kilo Glyph Cluster",
+      "channel": "kilo",
+      "finalStatus": "success",
+      "upstreamRequestAttempted": true,
+      "attempts": [
+        {
+          "status": "success",
+          "startedAt": "2026-11-27T16:07:09.002Z",
+          "elapsedMs": 1519,
+          "firstTextMs": 1517,
+          "thinking": "off/default",
+          "maxTokens": 1024,
+          "stopReason": "stop",
+          "text": "OK",
+          "exactOk": true,
+          "usage": {
+            "input": 163,
+            "output": 13,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "reasoning": 1,
+            "totalTokens": 176,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0,
+              "totalFromProvider": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

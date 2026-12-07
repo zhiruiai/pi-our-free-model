@@ -1,0 +1,215 @@
+{
+  "checkedDate": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "verification": "Public catalog GET only; not a new inference sweep",
+  "counts": {
+    "openCodeCatalogRows": 111,
+    "openCodeFreeEntries": 12,
+    "kiloCatalogRows": 464,
+    "kiloFreeEntries": 13,
+    "builtInChannelEntries": 25,
+    "openRouterFreeSuffixRows": 11,
+    "openRouterConcreteFreeRows": 10
+  },
+  "sources": {
+    "openCode": "https://opencode.ai/inference/v1/models",
+    "kilo": "https://ai-gateway.kilo.ai/api/v1/models",
+    "openRouter": "https://openrouter.ai/api/v1/models"
+  },
+  "entries": {
+    "openCode": [
+      {
+        "id": "big-pickle",
+        "name": "Big Pickle"
+      },
+      {
+        "id": "mimo-v2.6-flash-free",
+        "name": "MiMo V2.6 Flash"
+      },
+      {
+        "id": "deepseek-v4.1-flash-free",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      {
+        "id": "iceman-free",
+        "name": "Iceman"
+      },
+      {
+        "id": "flint-40b-free",
+        "name": "Flint 40B Free"
+      },
+      {
+        "id": "nemotron-3.5-super-vl-free",
+        "name": "Nemotron 3 5 Super Vl Free"
+      },
+      {
+        "id": "jev-1.13-free",
+        "name": "Jev 1 13 Free"
+      },
+      {
+        "id": "nemotron-3.5-lightning-free",
+        "name": "Nemotron 3.5 Lightning"
+      },
+      {
+        "id": "hy4-flash-free",
+        "name": "Hy4 Flash"
+      },
+      {
+        "id": "seaglass-alpha-free",
+        "name": "Seaglass Alpha Free"
+      },
+      {
+        "id": "subq-savant-1.4-free",
+        "name": "Subq Savant 1 4 Free"
+      },
+      {
+        "id": "tinsel-alpha-free",
+        "name": "Tinsel Alpha Free"
+      }
+    ],
+    "kilo": [
+      {
+        "id": "kilo-auto/free",
+        "name": "Kilo Auto Free"
+      },
+      {
+        "id": "stealth/tinsel-alpha",
+        "name": "Kilo Tinsel Alpha"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Kilo Flint 1.1"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "Kilo Toolcall"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "Kilo LFM3-1.7B"
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Kilo Particle-1"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "Kilo Nemotron 3.5 Super VL"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "Kilo Nemotron 3.5 Lightning"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "Kilo Nemotron 3 Ultra"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "Kilo Nemotron 3 Nano Omni"
+      },
+      {
+        "id": "openrouter/free",
+        "name": "Kilo OpenRouter Free Models Router"
+      },
+      {
+        "id": "reflection/beam-contributor",
+        "name": "Kilo Beam 1.0 Contributor"
+      },
+      {
+        "id": "stealth/glyph-cluster",
+        "name": "Kilo Glyph Cluster"
+      }
+    ],
+    "openRouter": [
+      {
+        "id": "~recursive/flint-latest:free",
+        "name": "Recursive: Flint Latest (free)"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)"
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "NVIDIA: Nemotron 3 Nano Omni (free)"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "name": "Google: Gemma 4 26B A4B  (free)"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free)"
+      }
+    ]
+  },
+  "kiloChangesSince20261128": {
+    "addedIds": [
+      "recursive/flint-v1.1:free",
+      "reflection/beam-contributor",
+      "scaledown/toolcall:free",
+      "stealth/tinsel-alpha"
+    ],
+    "removedIds": [
+      "baidu/ernie-5.5-flash-preview:free",
+      "recursive/flint-v1.0:free",
+      "reflection/beam-free"
+    ]
+  },
+  "kiloFreeAudioInputMetadata": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "input": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ],
+      "mandarinTranscriptionVerified": false,
+      "probeResults": "speech-check-2026-12-08.json"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "input": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ],
+      "mandarinTranscriptionVerified": false,
+      "probeResults": "speech-check-2026-12-08.json"
+    }
+  ]
+}

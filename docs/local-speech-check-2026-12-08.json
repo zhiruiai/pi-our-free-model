@@ -1,0 +1,208 @@
+{
+  "test": "local-whisper-cpp-tiny-zh-smoke",
+  "clientDate": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "startedAt": "2026-12-07T17:13:34.409178+00:00",
+  "expectedText": "你好，这是一段语音识别测试。测试数字是一二三四。",
+  "modelUrl": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin",
+  "engineSource": "https://github.com/ggml-org/whisper.cpp",
+  "backend": "CPU-only, Apple Accelerate, Metal disabled",
+  "stages": [
+    {
+      "name": "cpu",
+      "command": [
+        "/usr/sbin/sysctl",
+        "-n",
+        "machdep.cpu.brand_string"
+      ],
+      "elapsedSeconds": 0.004,
+      "exitCode": 0
+    },
+    {
+      "name": "memory",
+      "command": [
+        "/usr/sbin/sysctl",
+        "-n",
+        "hw.memsize"
+      ],
+      "elapsedSeconds": 0.003,
+      "exitCode": 0
+    },
+    {
+      "name": "uname",
+      "command": [
+        "/usr/bin/uname",
+        "-sm"
+      ],
+      "elapsedSeconds": 0.003,
+      "exitCode": 0
+    },
+    {
+      "name": "clang",
+      "command": [
+        "/usr/bin/clang",
+        "--version"
+      ],
+      "elapsedSeconds": 0.022,
+      "exitCode": 0
+    },
+    {
+      "name": "cmake-version",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/tmp/pi-ofm-dec08-asr/build-tools/cmake/data/bin/cmake",
+        "--version"
+      ],
+      "elapsedSeconds": 0.017,
+      "exitCode": 0
+    },
+    {
+      "name": "audio-info",
+      "command": [
+        "/usr/bin/afinfo",
+        "/tmp/pi-ofm-dec08-tools/audio/zh-probe.wav"
+      ],
+      "elapsedSeconds": 0.006,
+      "exitCode": 0
+    },
+    {
+      "name": "configure",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/tmp/pi-ofm-dec08-asr/build-tools/cmake/data/bin/cmake",
+        "-S",
+        "/tmp/pi-ofm-dec08-asr/whisper.cpp-master",
+        "-B",
+        "/tmp/pi-ofm-dec08-asr/build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_CXX_FLAGS=-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1",
+        "-DGGML_METAL=OFF",
+        "-DGGML_ACCELERATE=ON",
+        "-DGGML_NATIVE=OFF",
+        "-DWHISPER_BUILD_TESTS=OFF",
+        "-DWHISPER_BUILD_EXAMPLES=ON"
+      ],
+      "elapsedSeconds": 0.791,
+      "exitCode": 0
+    },
+    {
+      "name": "build",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/tmp/pi-ofm-dec08-asr/build-tools/cmake/data/bin/cmake",
+        "--build",
+        "/tmp/pi-ofm-dec08-asr/build",
+        "--target",
+        "whisper-cli",
+        "-j",
+        "4"
+      ],
+      "elapsedSeconds": 43.036,
+      "exitCode": 0
+    },
+    {
+      "name": "binary-file",
+      "command": [
+        "/usr/bin/file",
+        "/tmp/pi-ofm-dec08-asr/build/bin/whisper-cli"
+      ],
+      "elapsedSeconds": 0.008,
+      "exitCode": 0
+    },
+    {
+      "name": "cli-help",
+      "command": [
+        "/tmp/pi-ofm-dec08-asr/build/bin/whisper-cli",
+        "--help"
+      ],
+      "elapsedSeconds": 3.279,
+      "exitCode": 0
+    },
+    {
+      "name": "transcribe",
+      "command": [
+        "/tmp/pi-ofm-dec08-asr/build/bin/whisper-cli",
+        "-m",
+        "/tmp/pi-ofm-dec08-asr/models/ggml-tiny.bin",
+        "-f",
+        "/tmp/pi-ofm-dec08-tools/audio/zh-probe.wav",
+        "-l",
+        "zh",
+        "-t",
+        "4",
+        "-ng",
+        "-nt",
+        "-otxt",
+        "-oj",
+        "-of",
+        "/tmp/pi-ofm-dec08-asr/evidence/transcription"
+      ],
+      "elapsedSeconds": 0.82,
+      "exitCode": 0
+    }
+  ],
+  "hardware": {
+    "cpu": "Apple M1",
+    "memoryBytes": 17179869184,
+    "uname": "Darwin arm64"
+  },
+  "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "cmake": "cmake version 4.5.1\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+  "audioInfo": "File:           /tmp/pi-ofm-dec08-tools/audio/zh-probe.wav\nFile type ID:   WAVE\nNum Tracks:     1\n----\nData format:     1 ch,  16000 Hz, Int16\n                no channel layout.\nestimated duration: 5.741437 sec\naudio bytes: 183726\naudio packets: 91863\nbit rate: 256000 bits per second\npacket size upper bound: 2\nmaximum packet size: 2\naudio data file offset: 4096\noptimized\nsource bit depth: I16\n----",
+  "modelBytes": 77691713,
+  "modelSha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "audioBytes": 187822,
+  "audioSha256": "37965446dc7f5997cac1b4a49e06a7558774fa9227d102ae2aef511e98db7246",
+  "sourceArchiveSha256": "7bb7d74b7048fe517fe619032f50da92cd04d64648691aad79a27e26a6c71f48",
+  "sourceCommit": "140136efff9100c7888b276182073c138c4e4fde",
+  "sourceVersionCmake": [
+    "cmake_minimum_required(VERSION 3.5) # for add_link_options and implicit target directories.",
+    "set(WHISPER_VERSION_MAJOR 1)",
+    "set(WHISPER_VERSION_MINOR 9)",
+    "set(WHISPER_VERSION_PATCH 6)",
+    "set(WHISPER_VERSION_BASE \"${WHISPER_VERSION_MAJOR}.${WHISPER_VERSION_MINOR}.${WHISPER_VERSION_PATCH}\")",
+    "    set(WHISPER_VERSION \"${WHISPER_VERSION_BASE}-dev\")",
+    "    set(WHISPER_VERSION \"${WHISPER_VERSION_BASE}\")",
+    "message(STATUS \"whisper.cpp version: ${WHISPER_VERSION}\")",
+    "    WHISPER_VERSION=\"${WHISPER_VERSION}\"",
+    "    PARAKEET_VERSION=\"${WHISPER_VERSION}\""
+  ],
+  "sourceVersionHeader": [],
+  "binarySha256": "4d4fae3c5eb62a8153fc92e5693ab7971e4128f1d3b882c8b256bd8ab8af054d",
+  "binaryFile": "/tmp/pi-ofm-dec08-asr/build/bin/whisper-cli: Mach-O 64-bit executable arm64",
+  "cliHelp": "",
+  "transcript": "您好,这是一段语音是别测试,测试数字是1234",
+  "normalizedExpected": "你好这是一段语音识别测试测试数字是一二三四",
+  "normalizedTranscript": "您好这是一段语音是别测试测试数字是一二三四",
+  "normalizedExactMatch": false,
+  "normalizedCharacterErrorRate": 0.095238,
+  "status": "transcribed",
+  "accuracyInterpretation": "Nonempty output; discrepancies recorded; not an exact pass",
+  "completedAt": "2026-12-07T17:14:22.487655+00:00",
+  "elapsedSeconds": 48.077,
+  "engineVersion": "1.9.6-dev",
+  "modelMatchesOfficialSha256": true,
+  "audioDurationSeconds": 5.741437,
+  "inferenceWallSeconds": 0.82,
+  "engineReportedTotalMilliseconds": 791.64,
+  "normalizedCharacterEdits": 2,
+  "normalizedReferenceCharacters": 21,
+  "observedDifferences": [
+    "你→您",
+    "识→是",
+    "一二三四→1234（数字形式差异，规范化后不计错）",
+    "标点形式差异（规范化后不计错）"
+  ],
+  "setupNotes": [
+    "Source and official multilingual tiny weights were obtained by the parent browser after direct CLI network failures.",
+    "Source ZIP comment matches official GitHub commit; model SHA256 matches official Hugging Face file page.",
+    "Initial system CLT C++ standard header search failed; added an SDK C++ include path only to this temporary build.",
+    "Build ran with native arm64 tools; no changes were made to repository, vendor, system packages or global compiler configuration.",
+    "No initial prompt containing the expected transcript was supplied to ASR."
+  ],
+  "verificationScope": "One synthetic Mandarin sample; local CLI only, outside Pi. No account/API key or reference transcript prompt used. No general accuracy benchmark."
+}
